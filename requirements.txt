@@ -1,0 +1,22 @@
+# Core Dependencies
+agno==0.1.0
+openai>=1.0.0
+python-dotenv>=1.0.0
+
+# Vector Store
+faiss-cpu>=1.7.4
+
+# Document Processing
+langchain-community>=0.0.10
+langchain-text-splitters>=0.0.1
+pypdf>=3.17.0
+python-docx>=1.0.0
+
+# API Framework
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.0.0
+
+# Utilities
+numpy>=1.24.0
+tqdm>=4.66.0
